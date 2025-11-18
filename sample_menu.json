@@ -1,0 +1,58 @@
+[
+  {
+    "id": "m1",
+    "name": "Margherita Pizza",
+    "price": 249,
+    "category": "Sample",
+    "description": "Demo item"
+  },
+  {
+    "id": "m2",
+    "name": "Paneer Butter Masala",
+    "price": 179,
+    "category": "Sample",
+    "description": "Demo item"
+  },
+  {
+    "id": "m3",
+    "name": "Veg Biryani",
+    "price": 149,
+    "category": "Sample",
+    "description": "Demo item"
+  },
+  {
+    "id": "m4",
+    "name": "Masala Dosa",
+    "price": 99,
+    "category": "Sample",
+    "description": "Demo item"
+  },
+  {
+    "id": "m5",
+    "name": "Butter Chicken",
+    "price": 199,
+    "category": "Sample",
+    "description": "Demo item"
+  },
+  {
+    "id": "m6",
+    "name": "Veg Burger",
+    "price": 129,
+    "category": "Sample",
+    "description": "Demo item"
+  },
+  {
+    "id": "m7",
+    "name": "Schezwan Noodles",
+    "price": 139,
+    "category": "Sample",
+    "description": "Demo item"
+  },
+  {
+    "id": "m8",
+    "name": "Gulab Jamun",
+    "price": 59,
+    "category": "Sample",
+    "description": "Demo item"
+  }
+]

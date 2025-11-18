@@ -1,0 +1,19 @@
+<svg width="600" height="200" viewBox="0 0 600 200" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .c { transform-origin: 50% 50%; animation: bounce 2s infinite ease-in-out; }
+    .c2 { animation-delay: 0.2s; }
+    .c3 { animation-delay: 0.4s; }
+    @keyframes bounce {
+      0% { transform: translateY(0); opacity: 1; }
+      50% { transform: translateY(-18px); opacity: 0.85; }
+      100% { transform: translateY(0); opacity: 1; }
+    }
+    .text { font: 24px sans-serif; fill:#333; }
+  </style>
+  <g transform="translate(50,60)">
+    <circle class="c" cx="40" cy="40" r="30" fill="#f59e0b"/>
+    <circle class="c c2" cx="140" cy="40" r="30" fill="#ef4444"/>
+    <circle class="c c3" cx="240" cy="40" r="30" fill="#10b981"/>
+    <text class="text" x="320" y="50">Hot. Fresh. Delivered.</text>
+  </g>
+</svg>

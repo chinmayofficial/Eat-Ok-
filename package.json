@@ -1,0 +1,17 @@
+{
+  "name": "eatok-backend",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "*",
+    "cors": "*",
+    "better-sqlite3": "*",
+    "jsonwebtoken": "*",
+    "bcryptjs": "*",
+    "razorpay": "*",
+    "dotenv": "*"
+  }
+}
